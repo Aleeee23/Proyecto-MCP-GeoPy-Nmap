@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "geopy": {
+      "type": "local",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "geo_mcp.py"
+      ],
+      "enabled": true
+    },
+    "nmap": {
+      "type": "local",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "nmap_mcp.py"
+      ],
+      "enabled": true
+    }
+  }
+}
